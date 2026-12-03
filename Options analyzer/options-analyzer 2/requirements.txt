@@ -1,0 +1,11 @@
+# Install with:  pip install -r requirements.txt   (inside the .venv - see README)
+yfinance>=0.2.54
+fastapi>=0.110
+uvicorn>=0.27
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10        # optional but recommended: faster, more accurate normal distribution
+tzdata>=2024.1     # time-zone data (needed on Windows)
+# for the tests
+pytest>=8
+httpx>=0.25

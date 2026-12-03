@@ -1,0 +1,34 @@
+{
+  // Press F5 (Run > Start Debugging) and pick one of these.  The page opens in your browser.
+  // Stop with the red square (Shift+F5).  Breakpoints in any .py file work while it runs.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Options Analyzer (live data)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Options Analyzer (demo data, offline)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "args": ["--demo"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

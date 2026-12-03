@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abg-options-analyzer"
+version = "0.1.0"
+description = "ABG Options Analyzer - standalone options analysis page for the ABG / DAISY terminal"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["yfinance>=0.2.54", "fastapi>=0.110", "uvicorn>=0.27", "numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "tzdata>=2024.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.25"]
+
+[tool.setuptools.packages.find]
+include = ["abg_options*"]
+
+[tool.setuptools.package-data]
+abg_options = ["api/static/*", "api/static/vendor/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
